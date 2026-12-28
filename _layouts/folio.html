@@ -17,6 +17,7 @@
   <link rel="preload" as="font" href="/assets/folio/fonts/instrument-serif.woff2" crossorigin>
   <link rel="preload" as="font" href="/assets/folio/fonts/geist.woff2" crossorigin>
   <link rel="stylesheet" href="/assets/folio/folio.css">
+  {% if page.kind == 'detail' %}<link rel="stylesheet" href="/assets/folio/detail.css">{% endif %}
   <script defer src="/assets/folio/folio.js"></script>
   {% if page.art %}<script defer src="/assets/folio/sculpture.js"></script>{% endif %}
 </head>
@@ -41,7 +42,7 @@
       <img src="/assets/folio/mark.svg" width="36" height="36" alt="">Fann Cai
     </a>
     <nav class="site-nav" aria-label="Primary">
-      <a class="menu-link" href="/#work" data-zh="项目">Projects</a>
+      <a class="menu-link" href="/#work" data-zh="作品">Work</a>
       <a class="menu-link" href="/#about" data-zh="关于我">About</a>
       <a class="menu-link icon-link" href="/cv/" {% if page.kind == 'cv' %}aria-current="page"{% endif %}>
         <span data-zh="简历">CV</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>

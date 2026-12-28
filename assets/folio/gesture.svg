@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" fill="none" stroke="#6745a9" stroke-linejoin="round">
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0H16" stroke-width=".75" opacity=".16"/>
+    </pattern>
+    <g id="point" fill="#fff" stroke-width="1.6"><circle r="4"/></g>
+    <g id="joint"><circle r="3" fill="#493185" stroke="none"/></g>
+  </defs>
+  <rect width="440" height="290" fill="url(#grid)" stroke="none"/>
+  <g opacity=".66" stroke-width=".9">
+    <path d="M107 36V279M322 36V279M50 52H392M50 264H392" stroke-dasharray="3 5"/>
+    <path d="M40 158H399M220 29V279" stroke-dasharray="2 5"/>
+    <circle cx="220" cy="158" r="104" stroke-dasharray="4 5"/>
+    <path d="M105 153v10m-5-5h10m207 0h10m-5-5v10"/>
+  </g>
+  <path d="M106 71V52h19m178 0h19v19m0 174v19h-19m-178 0h-19v-19" stroke-width="3"/>
+  <path d="M198 251C197 235 178 232 166 212L129 163C122 150 136 146 146 153L180 183 161 99Q158 88 167 85C176 82 180 89 182 97L199 151Q201 154 203 151L198 76C197 61 216 59 218 76L226 146Q227 150 230 147L240 84C242 69 262 74 260 88L253 156Q255 160 258 155L278 112C283 101 299 107 295 121L272 190C267 211 249 229 246 251Z" fill="#d1c2f2" stroke-width="1.8"/>
+  <path d="M174 181Q196 191 195 215M198 192Q219 182 253 185M202 221Q218 209 230 196" stroke-width=".9" opacity=".65"/>
+  <g stroke="#563598" stroke-width="1.8">
+    <path d="M222 242 183 209 164 190 149 170 136 157M222 242 189 165 181 132 176 111 171 94M222 242 215 158 211 120 209 96 208 74M222 242 238 159 244 126 247 105 250 84M222 242 258 173 271 149 279 131 286 114"/>
+    <path d="M189 165 215 158 238 159 258 173" fill="#6843ab"/>
+  </g>
+  <g>
+    <use href="#point" x="222" y="242"/>
+    <use href="#joint" x="183" y="209"/><use href="#joint" x="164" y="190"/><use href="#joint" x="149" y="170"/><use href="#point" x="136" y="157"/>
+    <use href="#point" x="189" y="165"/><use href="#joint" x="181" y="132"/><use href="#joint" x="176" y="111"/><use href="#point" x="171" y="94"/>
+    <use href="#point" x="215" y="158"/><use href="#joint" x="211" y="120"/><use href="#joint" x="209" y="96"/><use href="#point" x="208" y="74"/>
+    <use href="#point" x="238" y="159"/><use href="#joint" x="244" y="126"/><use href="#joint" x="247" y="105"/><use href="#point" x="250" y="84"/>
+    <use href="#point" x="258" y="173"/><use href="#joint" x="271" y="149"/><use href="#joint" x="279" y="131"/><use href="#point" x="286" y="114"/>
+  </g>
+  <path d="M136 157 87 109H45M258 173 335 207H390" stroke-width="1"/>
+  <path d="M42 109H65M365 207H395" stroke-width="4"/>
+  <path d="M42 117H57M42 122H51M369 215H395M379 220H395" stroke-width="2"/>
+</svg>

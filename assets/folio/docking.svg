@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" fill="none" stroke="#275c82" stroke-linejoin="round">
+  <defs>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r=".8" fill="#97b3c9" stroke="none"/>
+    </pattern>
+    <g id="rotor">
+      <circle r="33" fill="#edf6fb" fill-opacity=".5" stroke-width="1.2"/>
+      <circle r="29" stroke-dasharray="4 5" stroke-width=".9"/>
+      <path d="M-4 0Q-6-10-2-28C6-28 8-11 3-1L4 0Q6 10 2 28C-6 28-8 11-3 1Z" fill="currentColor"/>
+      <circle r="6" fill="#edf6fb" stroke-width="1.6"/><circle r="2.4" fill="#19476d"/>
+    </g>
+    <g id="drone" stroke-width="1.55">
+      <path d="M19-18H72L93-9V9L72 18H19M68-18V18M77-15V15"/>
+      <path d="M89-13H95V13H89Z" fill="#e78642" stroke="#aa511e"/>
+      <path d="M-45-36-37-43 0-10 37-43 45-36 11 0 45 36 37 43 0 10-37 43-45 36-11 0Z" fill="#8fb8cf"/>
+      <use href="#rotor" transform="translate(-41 -40) rotate(-56)"/>
+      <use href="#rotor" transform="translate(41 -40) rotate(54)"/>
+      <use href="#rotor" transform="translate(-41 40) rotate(47)"/>
+      <use href="#rotor" transform="translate(41 40) rotate(-34)"/>
+      <path d="M-30-12-19-25H16L29-14V14L16 25H-19L-30 12Z" fill="currentColor"/>
+      <rect x="-19" y="-17" width="36" height="34" rx="4" fill="#f5fbff"/>
+      <path d="M-11-10H8V10H-11ZM-7-14v4m5-4v4m5-4v4M-7 10v4m5-4v4m5-4v4" fill="currentColor" stroke-width="1.1"/>
+      <path d="M22-7V7M-25-7V7M-18-21h7m-7 42h7" stroke="#f5fbff"/>
+    </g>
+    <g id="cross"><path d="M-5 0H5M0-5V5"/></g>
+  </defs>
+  <rect width="440" height="290" fill="url(#dots)" opacity=".45" stroke="none"/>
+  <g opacity=".65" stroke-width=".8">
+    <path d="M0 155H440M110 51V262M330 51V262M23 80H417M23 230H417" stroke-dasharray="4 4"/>
+    <circle cx="110" cy="155" r="96" stroke-dasharray="2 5"/><circle cx="330" cy="155" r="96" stroke-dasharray="2 5"/>
+    <path d="M110 245V257M330 245V257M110 251H330M105 256l10-10M325 256l10-10"/>
+  </g>
+  <path d="M220 56V240" stroke-dasharray="6 4" stroke="#b96228"/>
+  <use href="#drone" transform="translate(110 155)" color="#367698"/>
+  <use href="#drone" transform="translate(330 155) scale(-1 1)" color="#9bbfd9"/>
+  <g stroke="#b96228" stroke-width="1.5">
+    <path d="M169 115H207l-7-5m7 5-7 5M271 115H233l7-5m-7 5 7 5"/>
+    <circle cx="220" cy="155" r="24" stroke-dasharray="2 4"/>
+    <path d="M216 155H224M220 151V159"/>
+  </g>
+  <use href="#cross" x="26" y="80"/><use href="#cross" x="414" y="230"/>
+  <use href="#cross" x="26" y="230"/><use href="#cross" x="414" y="80"/>
+</svg>

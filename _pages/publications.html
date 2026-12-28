@@ -1,36 +1,49 @@
 ---
-layout: archive
-title: "Publications"
+layout: folio
+kind: detail
+title: Dual-drone docking — Yifan Cai
+description: "Yifan Cai’s IEEE CASE 2026 paper on midair docking between two quadrotors. Read the paper, see the citation and explore related code."
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<a class="icon-link back-link" href="/#work">
+  <svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg><span data-zh="精选作品">Selected work</span>
+</a>
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<article class="paper">
+  <div class="paper-head">
+    <div>
+      <p class="kicker" data-zh="第一作者 · IEEE CASE 2026">First author · IEEE CASE 2026</p>
+      <h1><span data-zh="双无人机">Dual-drone</span> <em data-zh="空中对接">docking</em></h1>
+      <p class="lead" data-zh="两架无人机都在运动，跟随机该在什么时候靠近领航机？我们让控制器根据两机的相对位置和朝向判断何时进入下一阶段。对齐后，轻量化磁吸机构将两机连接起来。">When both drones are moving, when should the follower close the gap? Our controller checks how the two aircraft line up before advancing. Once aligned, a lightweight magnetic latch joins them in flight.</p>
+      <p class="paper-note" data-zh="我们在仿真和实飞中记录了两机的间距、朝向和速度，观察它们从接近到对接后恢复稳定的全过程。">In simulation and flight tests, we tracked the distance, heading and velocity of the two drones from approach until they settled into formation after contact.</p>
+      <div class="actions">
+        <a class="pill solid" href="https://doi.org/10.1109/CASE69030.2026.11704275">
+          <span data-zh="查看 IEEE 论文">Read on IEEE</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+        </a>
+        <a class="icon-link" href="https://arxiv.org/abs/2605.29410">
+          <span data-zh="arXiv 预印本">arXiv preprint</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+        </a>
+      </div>
+    </div>
+    <figure class="print sky">
+      <img src="/assets/folio/docking.svg" width="440" height="290" alt="">
+      <figcaption class="plate" data-zh="示意图 / 磁吸对接">Fig. 01 / Magnetic capture</figcaption>
+    </figure>
+  </div>
+  <section class="section cv-group" aria-labelledby="publication">
+    <h2 id="publication" data-zh="论文信息">Publication</h2>
+    <div class="entries">
+      <h3 lang="en">A Progress-Aware Leader-Follower Midair Docking System for Dual-Drone Aerial Manipulation</h3>
+      <p lang="en"><strong>Yifan Cai</strong>, Jan Ming Kevin Tan, Xiangqi Li, Chenzhe Jin, Narsimlu Kemsaram, Valerio Modugno</p>
+      <p lang="en"><cite>2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)</cite>, Shenyang, China, pp. 276–283.</p>
+      <div class="references">
+        <a class="icon-link" href="https://discovery.ucl.ac.uk/id/eprint/10233270/">UCL Discovery<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        <a class="icon-link" href="https://github.com/chrysanthemum-boy/Coordinated-Aerial-Acoustophoretic-Manipulation-Using-Dual-Drones">
+          <span data-zh="GitHub 相关代码">Related code on GitHub</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</article>

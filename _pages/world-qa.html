@@ -1,0 +1,92 @@
+---
+layout: folio
+kind: detail
+title: Open-world QA tools — Yifan Cai
+description: "An interactive example of how I test open-world games. Check roads and bridges, compare builds and find performance hotspots on a fictional map."
+permalink: /work/world-qa/
+author_profile: false
+---
+
+<a class="icon-link back-link" href="/#work">
+  <svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg><span data-zh="精选作品">Selected work</span>
+</a>
+
+<article>
+  <header class="qa-head">
+    <h1><span data-zh="游戏大世界">Open-world</span> <em data-zh="测试工具">QA tools</em></h1>
+    <p class="lead" data-zh="每次重新生成地形和道路，测试人员都要决定先去哪里。我把道路检查、版本对比和性能分析放在同一张地图上，方便规划下一轮实机巡检。">After a world regenerates, where should playtesters go first? I bring road checks, build comparisons and performance data onto one map to plan the next playtest.</p>
+  </header>
+
+  <fieldset class="explorer">
+    <legend class="visually-hidden" data-zh="切换示例地图图层">Choose a sample map layer</legend>
+    <input class="visually-hidden" type="radio" name="layer" id="roads" checked>
+    <label for="roads" data-zh="路网检查">Road checks</label>
+    <input class="visually-hidden" type="radio" name="layer" id="changes">
+    <label for="changes" data-zh="版本对比">Build changes</label>
+    <input class="visually-hidden" type="radio" name="layer" id="load">
+    <label for="load" data-zh="性能热点">Hotspots</label>
+
+    <div class="qa-view">
+      <figure>
+        <div class="terrain print blue">
+          <img src="/assets/folio/world.svg#base" width="440" height="290" alt="">
+          <svg aria-hidden="true" viewBox="0 0 440 290">
+            <g class="road-layer">
+              <circle class="focus-ring" cx="144" cy="139" r="16"/>
+              <circle class="focus-ring" cx="267" cy="125" r="17"/>
+              <path class="leader-line" d="M144 155v18M267 108V90"/>
+              <g class="map-pin" transform="translate(144 181)"><circle r="13"/><text y="4">1</text></g>
+              <g class="map-pin" transform="translate(267 82)"><circle r="13"/><text y="4">2</text></g>
+            </g>
+            <g class="changes-layer">
+              <path d="M84 216V139H182C202 139 199 119 218 119H267V125" class="inspection-path"/>
+              <g class="map-pin fixed" transform="translate(84 216)">
+                <circle r="12"/><path d="m-5 0 3 3 7-7"/>
+              </g>
+              <g class="map-pin new" transform="translate(144 139)">
+                <circle r="12"/><path d="M-5 0H5M0-5V5"/>
+              </g>
+              <g class="map-pin" transform="translate(267 125)">
+                <circle r="12"/><path d="M-5 0H5"/>
+              </g>
+            </g>
+            <g class="load-layer">
+              <path fill="#ffdf62" d="M52 152h40v40H52zM92 172h20v40H92zM272 152h40v60h-40zM312 132h40v40h-40zM352 152h40v60h-40zM292 212h80v20h-80z"/>
+              <path fill="#ff8936" d="M72 172h20v20H72zM292 172h20v40h-20zM312 152h40v20h-40zM352 172h20v40h-20zM312 212h40v20h-40z"/>
+              <path fill="#ec4227" d="M312 172h40v40h-40z"/>
+              <path class="hotspot" d="M308 181v-13h13m22 0h13v13m0 22v13h-13m-22 0h-13v-13"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption class="map-caption" data-zh="交互示例 · 地图和检测数据均为虚构">Interactive example · Fictional map and sample data</figcaption>
+      </figure>
+      <div class="map-notes">
+        <section class="road-layer">
+          <p class="kicker" data-zh="01 / 路网连通性">01 / Connectivity</p>
+          <h2 data-zh="这条路能走通吗？">Can you cross the river?</h2>
+          <p data-zh="工具沿道路检查相邻路段是否相连，再检查桥面与两岸道路的衔接。西岸到东岸的路上有两处需要实机复查。">I check where road segments end and how the bridge meets each bank. Two spots on this crossing need a closer look in the game.</p>
+          <ul class="key">
+            <li><span class="pin-key">1</span><span data-zh="西岸路段中间留有缺口。">A gap splits the western road.</span></li>
+            <li><span class="pin-key">2</span><span data-zh="东岸桥头与道路错位。">The eastern ramp misses the bridge.</span></li>
+          </ul>
+        </section>
+        <section class="changes-layer">
+          <p class="kicker" data-zh="02 / 版本回归">02 / Regression testing</p>
+          <h2 data-zh="这次改了哪里？">What changed?</h2>
+          <p data-zh="将两版结果按位置对齐，用虚线串起复查路线。先复测西南岔口，再去确认新增的断路和仍然错位的桥头。">I match findings by location across builds. The dotted route starts at the repaired junction, then visits the new gap and the unresolved bridge.</p>
+          <ul class="key">
+            <li><span class="pin-key fixed">✓</span><span data-zh="已修复 · 西南岔口">Fixed · Southwest junction</span></li>
+            <li><span class="pin-key new">+</span><span data-zh="本版新增 · 西岸断路">New · Gap on the west bank</span></li>
+            <li><span class="pin-key">−</span><span data-zh="仍然存在 · 东岸桥头">Still open · Eastern ramp</span></li>
+          </ul>
+        </section>
+        <section class="load-layer">
+          <p class="kicker" data-zh="03 / 性能分析">03 / Performance</p>
+          <h2 data-zh="先去哪里测性能？">Where should we profile?</h2>
+          <p data-zh="我把各个兴趣点（POI）的资源开销按网格汇总。东岸集市的预估负载最高，适合优先安排实机跑测，记录经过这里时的帧耗时。">I group resource costs for points of interest by grid cell. The east-bank market has the highest estimated load, so I’d measure frame times there first.</p>
+          <div class="heat-key"><span data-zh="预估负载低">Low estimated load</span><i></i><span data-zh="高">High</span></div>
+        </section>
+      </div>
+    </div>
+  </fieldset>
+</article>

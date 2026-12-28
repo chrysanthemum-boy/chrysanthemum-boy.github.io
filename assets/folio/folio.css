@@ -139,16 +139,19 @@ figcaption { display: flex; align-items: center; justify-content: center; gap: 2
 h2 { font-size: clamp(54px, 5vw, 74px); letter-spacing: -.028em; }
 .secondary { font-size: 14px; }
 .secondary .icon { width: 16px; }
-.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 2.2vw, 35px); }
+.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(44px, 4.2vw, 62px) clamp(20px, 2.2vw, 35px); }
 .project { display: block; }
 .print { position: relative; overflow: hidden; border-radius: 6px; }
 .blue { background: #e4ebff; color: #2147b0; }
 .mint { background: #e1ece5; color: #246250; }
 .apricot { background: #f6e6d7; color: #994720; }
+.sky { background: #e2edf5; color: #245276; }
+.lavender { background: #ece7f8; color: #583d99; }
+.lagoon { background: #dfeeed; color: #176062; }
 .print img { width: 100%; height: auto; transition: transform .7s cubic-bezier(.2,.7,.2,1); }
 .plate { position: absolute; top: 8%; left: 6%; font-size: clamp(10px, .8vw, 12px); gap: .6em; }
 h3 { font-size: clamp(24px, 2.05vw, 31px); font-weight: 520; line-height: 1.19; letter-spacing: -.04em; text-wrap: balance; }
-.project h3 { margin: 22px 0 11px; }
+.project h3 { margin: 22px 0 11px; gap: 6px; font-size: clamp(20px, 2vw, 29px); }
 .project .icon { width: 24px; height: 24px; stroke-width: 1.4; transition: transform .25s; }
 .project p, .entries p, .story p { color: var(--sub); text-wrap: pretty; line-height: 1.66; }
 .about, .cv-group { display: grid; grid-template-columns: 35% minmax(0, 1fr); gap: 2%; }
@@ -203,6 +206,9 @@ footer { background: #eef0ed; }
   .project p { font-size: 15px; }
   .about,.cv-group { grid-template-columns: 31% 1fr; gap: 4%; }
 }
+@media (min-width: 681px) and (max-width: 940px) {
+  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 800px) {
   .wrap { width: 90%; }
   .site-nav, .lang { gap: 20px; }
@@ -218,10 +224,10 @@ footer { background: #eef0ed; }
   .git { font-size: 14px; gap: 7px; }
   .octocat { width: 18px; }
   .git .icon { width: 14px; }
-  .projects { gap: 16px; }
-  .project h3 { font-size: 21px; gap: 6px; }
+  .projects { gap: 36px 16px; }
+  .project h3 { font-size: 23px; }
   .project .icon { width: 19px; height: 19px; }
-  .plate { font-size: 9px; }
+  .plate { font-size: 10px; }
   .cv-group { display: block; }
   .entries { margin-top: 30px; }
 }
@@ -246,7 +252,7 @@ footer { background: #eef0ed; }
   .secondary { gap: 3px; font-size: 12px; white-space: nowrap; }
   .secondary .icon { width: 14px; }
   .projects { grid-template-columns: 1fr; gap: 40px; }
-  .plate { font-size: 11px; }
+  .plate { font-size: clamp(9px, 2.9vw, 11px); }
   .project h3 { font-size: 26px; margin: 17px 0 8px; }
   .project .icon { width: 22px; height: 22px; }
   .project p { font-size: 16px; }

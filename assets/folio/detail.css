@@ -1,0 +1,80 @@
+.back-link { margin-top: clamp(24px, 3.2vw, 48px); font-size: 15px; color: var(--sub); }
+.detail h1 {
+  font-size: clamp(62px, 6.8vw, 102px); line-height: 1.03; white-space: normal; text-wrap: balance;
+  margin: 18px 0 24px;
+}
+.detail .lead { max-width: 40em; }
+:lang(zh) .detail h1 { font-family: inherit; font-size: clamp(38px, 4.1vw, 62px); font-weight: 500; line-height: 1.25; }
+:lang(zh) .detail h1 em { font: inherit; margin-left: -.25em; }
+.detail .plate { margin-top: 0; }
+
+/* Conference paper */
+.paper-head, .qa-head, .qa-view { display: grid; align-items: center; gap: 5%; }
+.paper-head { grid-template-columns: 50% 45%; padding: clamp(36px, 4vw, 60px) 0 var(--space); }
+.paper-head h1 { font-size: clamp(54px, 6.2vw, 90px); }
+.paper-note, .map-notes h2 + p { color: var(--sub); line-height: 1.7; margin-top: 18px; text-wrap: pretty; }
+.paper .actions { flex-wrap: wrap; gap: 16px 28px; margin-top: 32px; }
+.paper .entries h3 { max-width: 42ch; line-height: 1.3; }
+.paper .entries strong { color: var(--ink); font-weight: 600; }
+
+/* Switch map overlays and their accompanying descriptions together. */
+.qa-head { grid-template-columns: 51% 44%; padding: clamp(28px, 3.2vw, 46px) 0; }
+.qa-head h1 { margin: 0; font-size: clamp(56px, 6vw, 88px); }
+.qa-head .lead { font-size: clamp(17px, 1.32vw, 20px); }
+.explorer { position: relative; min-width: 0; padding: 0 0 var(--space); margin: 0; border: 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.explorer label {
+  display: inline-block; margin-right: 2em; padding: 12px 0 14px; cursor: pointer;
+  color: var(--sub); font-size: 16px; font-weight: 500; border-bottom: 2px solid transparent;
+}
+.explorer label:hover { color: var(--ink); }
+.explorer input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 3px; }
+.explorer input:checked + label { color: var(--accent); border-color: var(--accent); }
+.qa-view { grid-template-columns: 58% 37%; border-top: 1px solid var(--rule); padding-top: 32px; }
+.terrain svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.map-caption { margin-top: 14px; justify-content: flex-start; color: var(--sub); font-size: 13px; }
+.map-notes { padding-bottom: 32px; }
+.map-notes h2 { font-size: clamp(42px, 3.85vw, 64px); margin-top: 20px; text-wrap: balance; }
+:lang(zh) .map-notes h2 { font-size: clamp(28px, 2.65vw, 40px); line-height: 1.25; }
+.road-layer, .changes-layer, .load-layer { display: none; }
+#roads:checked ~ .qa-view .road-layer,
+#changes:checked ~ .qa-view .changes-layer,
+#load:checked ~ .qa-view .load-layer { display: block; }
+.map-pin, .pin-key { color: #2348c5; }
+.fixed { color: #117155; }
+.new { color: #bb4014; }
+.map-pin circle, .map-pin path { fill: currentColor; stroke: #fff; stroke-width: 2; }
+.map-pin text { fill: #fff; text-anchor: middle; font: 600 12px Geist, sans-serif; }
+.focus-ring, .leader-line { fill: none; stroke: #2348c5; stroke-width: 1.6; }
+.focus-ring { stroke-dasharray: 3 2; }
+.inspection-path { fill: none; stroke: #142870; stroke-dasharray: 2 5; stroke-width: 2.5; stroke-linecap: round; }
+.load-layer path { stroke: #fff; stroke-width: .7; opacity: .75; }
+.load-layer .hotspot { stroke: #6b230f; stroke-width: 2; opacity: 1; fill: none; }
+.key { list-style: none; padding: 0; margin: 24px 0 0; }
+.key li { display: flex; align-items: center; gap: 12px; margin-top: 12px; font-size: 15px; }
+.pin-key { display: grid; place-items: center; flex: none; border: 1px solid; border-radius: 100%; width: 23px; height: 23px; font: 600 13px/1 Geist, sans-serif; }
+.heat-key { display: flex; align-items: center; gap: 12px; margin-top: 28px; font-size: 14px; }
+.heat-key i { flex: 1; height: 7px; background: linear-gradient(90deg,#ffdf62,#ff8936,#ec4227); }
+
+@media (max-width: 960px) {
+  .qa-head { display: block; }
+  .qa-head .lead { margin-top: 18px; }
+  .qa-view { grid-template-columns: 53% 43%; gap: 4%; }
+  .map-notes { padding-bottom: 0; }
+  .map-notes h2 { font-size: 38px; }
+  .map-notes h2 + p { font-size: 15px; }
+}
+@media (max-width: 760px) {
+  .paper-head, .qa-view { grid-template-columns: 100%; gap: 32px; }
+  .detail h1 { font-size: clamp(44px, 11.6vw, 74px); }
+  :lang(zh) .detail h1 { font-size: clamp(30px, 8.8vw, 46px); }
+  .paper .actions { gap: 12px 20px; font-size: 14px; margin-top: 24px; }
+  .paper .pill { padding-inline: 16px; gap: 10px; }
+  .explorer label { font-size: clamp(13px, 3.4vw, 16px); margin-right: clamp(12px, 4vw, 30px); }
+  .explorer label:last-of-type { margin-right: 0; }
+  .qa-view { align-items: start; padding-top: 22px; }
+  .map-notes h2 { margin-top: 14px; font-size: 42px; }
+  .map-caption { font-size: 12px; margin-top: 10px; }
+  .map-notes h2 + p { font-size: 16px; margin-top: 12px; }
+  .key { margin-top: 20px; }
+}

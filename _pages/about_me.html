@@ -3,8 +3,63 @@ permalink: /
 layout: folio
 kind: home
 title: Yifan Cai — Software Engineering & IoT
-description: "Fann Cai’s portfolio. Backend development, software testing and connected devices. Selected work, experience and contact details."
+description: "Fann Cai’s portfolio. Open-world game testing tools, research on dual-drone docking and selected GitHub projects."
 art: true
+featured:
+  - title: Open-world QA tools
+    zh_title: 游戏大世界测试工具
+    category: Game QA
+    zh_category: 游戏测试
+    url: /work/world-qa/
+    art: world
+    color: blue
+    summary: "I built map tools to spot broken roads, compare game builds and plan test routes. Explore a sample map."
+    zh_summary: "我开发了地图测试工具，用来排查断路和桥头错位、对比版本变化、规划巡检路线。点开可以试用示例地图。"
+  - title: Dual-drone docking
+    zh_title: 双无人机空中对接
+    category: IEEE CASE 2026
+    zh_category: IEEE CASE 2026
+    url: /publications/
+    art: docking
+    color: sky
+    summary: "My first-author paper on how two drones align and dock in flight, tested in simulation and with real aircraft."
+    zh_summary: "两架无人机怎样在飞行中对齐并完成对接？我在这篇第一作者论文中介绍了系统设计、仿真和实飞实验。"
+  - title: EEGMotions
+    zh_title: EEGMotions
+    category: GitHub · Robotics
+    zh_category: GitHub · 机器人
+    url: https://github.com/chrysanthemum-boy/EEGMotions
+    art: dogee
+    color: mint
+    summary: "A Flutter app pairs with a Raspberry Pi 5 to display live EEG signals and control a Unitree Go1 robot dog."
+    zh_summary: "用 Flutter 应用连接树莓派 5，实时查看脑电信号，并通过手机控制宇树 Go1 机器狗。"
+  - title: YOLOv5 Gestures
+    zh_title: YOLOv5 手势识别
+    category: GitHub · Vision
+    zh_category: GitHub · 计算机视觉
+    url: https://github.com/chrysanthemum-boy/YOLOv5
+    art: gesture
+    color: lavender
+    summary: "I adapted YOLOv5 for hand gesture detection and shared my training images, annotated dataset and model weights."
+    zh_summary: "基于 YOLOv5 改编的手势检测项目，整理了训练图片、自制手势数据集和模型权重。"
+  - title: Multi-robot navigation
+    zh_title: 多机器人路径规划
+    category: GitHub · Planning
+    zh_category: GitHub · 路径规划
+    url: https://github.com/chrysanthemum-boy/COMP0182-Real-world-Multi-agent-Systems
+    art: routes
+    color: lagoon
+    summary: "A TurtleBot simulation for comparing how A*, RRT and RRT* plan routes for robots sharing the same space."
+    zh_summary: "在 TurtleBot 仿真中切换 A*、RRT 和 RRT*，对比多台机器人在同一片区域内的避碰路线。"
+  - title: LaTeX Resume
+    zh_title: 中文简历模板
+    category: GitHub · Typography
+    zh_category: GitHub · 排版工具
+    url: https://github.com/chrysanthemum-boy/Resume
+    art: typeset
+    color: apricot
+    summary: "A single-file Chinese résumé template for Overleaf. Edit your details and compile a one-page PDF without installing fonts."
+    zh_summary: "一份可以直接导入 Overleaf 的单文件中文简历模板。替换个人信息就能生成一页 PDF，无需另装字体。"
 author_profile: false
 redirect_from:
   - /about/
@@ -17,7 +72,7 @@ redirect_from:
     <h1 id="name">Yifan <em>Cai</em><span class="period">.</span></h1>
     <p class="lead" data-zh="你好，我是 Fann。我做后端开发和自动化测试，也在探索如何用联网设备帮助人们感知周围的世界。">Hi, I’m Fann. I build backend systems, write automated tests, and explore how connected devices can help people navigate the world.</p>
     <div class="actions">
-      <a class="pill solid" href="#work"><span data-zh="浏览项目">View projects</span>
+      <a class="pill solid" href="#work"><span data-zh="浏览作品">View work</span>
         <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg>
       </a>
       <a class="icon-link git" href="https://github.com/{{ site.author.github }}">
@@ -46,36 +101,24 @@ redirect_from:
 
 <section class="work section" id="work" aria-labelledby="work-heading">
   <div class="section-head">
-    <h2 id="work-heading"><span data-zh="精选">Selected</span> <em data-zh="项目">work</em></h2>
+    <h2 id="work-heading"><span data-zh="精选">Selected</span> <em data-zh="作品">work</em></h2>
     <a class="icon-link secondary" href="https://github.com/{{ site.author.github }}?tab=repositories">
       <span data-zh="更多 GitHub 仓库">More on GitHub</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
     </a>
   </div>
   <div class="projects">
-    <a class="project" href="https://github.com/infiniflow/ragflow">
-      <div class="print blue">
-        <img src="/assets/folio/index.svg" width="440" height="290" alt="">
-        <span class="plate">01 / <span data-zh="后端开发">Backend</span></span>
+    {% for item in page.featured %}
+    <a class="project" href="{{ item.url | escape }}">
+      <div class="print {{ item.color }}">
+        <img src="/assets/folio/{{ item.art }}.svg" width="440" height="290" alt="">
+        <span class="plate">{{ forloop.index | prepend: '0' | slice: -2, 2 }} / <span data-zh="{{ item.zh_category | escape }}">{{ item.category | escape }}</span></span>
       </div>
-      <h3>RAGFlow<svg class="icon" aria-hidden="true"><use href="#external"/></svg></h3>
-      <p data-zh="在 InfiniFlow 实习期间，我用 Flask 开发了文档上传、下载与管理接口，并训练了用于解析 PDF 的检测模型。">At InfiniFlow, I built file management APIs in Flask and trained a detection model for parsing PDFs.</p>
+      <h3><span data-zh="{{ item.zh_title | escape }}">{{ item.title | escape }}</span>
+        <svg class="icon" aria-hidden="true"><use href="{% if item.url contains 'https://' %}#external{% else %}#arrow{% endif %}"/></svg>
+      </h3>
+      <p data-zh="{{ item.zh_summary | escape }}">{{ item.summary | escape }}</p>
     </a>
-    <a class="project" href="/files/Dogee_website.html">
-      <div class="print mint">
-        <img src="/assets/folio/dogee.svg" width="440" height="290" alt="">
-        <span class="plate">02 / <span data-zh="辅助机器人">Robotics</span></span>
-      </div>
-      <h3>Dogee<svg class="icon" aria-hidden="true"><use href="#external"/></svg></h3>
-      <p data-zh="面向视障人士的辅助出行概念设计，将脑电头带、导盲机器犬和手机应用连接起来。">An assistive robotics concept that pairs a guide robot with an EEG headband and a companion app for people with visual impairments.</p>
-    </a>
-    <a class="project" href="https://github.com/{{ site.author.github }}/Resume">
-      <div class="print apricot">
-        <img src="/assets/folio/typeset.svg" width="440" height="290" alt="">
-        <span class="plate">03 / <span data-zh="排版工具">Typography</span></span>
-      </div>
-      <h3><span data-zh="中文简历模板">LaTeX Resume</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></h3>
-      <p data-zh="一份单页中文简历模板。只用一个 LaTeX 文件，就能在 Overleaf 里直接编辑、编译和导出。">A one-page Chinese résumé template. A single LaTeX file takes you from a blank profile to a printable PDF in Overleaf.</p>
-    </a>
+    {% endfor %}
   </div>
 </section>
 
