@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Fann's website"
+title                    : "Yifan Cai"
 title_separator          : "-"
 name                     : &name "Yifan Cai"
 description              : &description "Keep on learning, keen on living!"
@@ -21,10 +21,9 @@ repository               : "chrysanthemum-boy/chrysanthemum-boy.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "my_photo.jpg"
   name             : "Yifan Cai"
   pronouns         : # example: "she/her"  
-  bio              : "Computer Science & IoT student"
+  bio              : "Computer Science & IoT"
   location         : "London"
   employer         : "University College London"
   uri              : # URL

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" fill="none">
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#3857b7" opacity=".28"/>
+    </pattern>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0v6" stroke="#395bdc" stroke-width="2"/>
+    </pattern>
+    <path id="sheet" d="M0 0H146V146H0Z"/>
+    <g id="node" fill="#f4f7ff" stroke="#2047d7"><circle r="5.2"/><circle r="1.7" fill="#2047d7"/></g>
+  </defs>
+  <rect width="440" height="290" fill="url(#dots)"/>
+  <g stroke="#3157cf" stroke-width=".85">
+    <path d="M58 138 218 55l164 85M60 186l160 84 166-86M79 116v85m282-85v85M220 36v225" stroke-dasharray="3 5"/>
+    <g transform="matrix(.96 .48 -.96 .48 220 116)" stroke-width="1.25">
+      <use href="#sheet" fill="#3458ed"/>
+      <use href="#sheet" y="-1" x="-1" fill="url(#lines)"/>
+      <use href="#sheet" transform="translate(-7 -7)" fill="#7f9bff"/>
+      <use href="#sheet" transform="translate(-13 -13)" fill="#98afff"/>
+      <use href="#sheet" transform="translate(-36 -36)" fill="#b9caff" fill-opacity=".94"/>
+      <g transform="translate(-67 -67)">
+        <use href="#sheet" fill="#f7faff"/>
+        <rect x="14" y="14" width="70" height="9" fill="#284beb"/>
+        <path d="M14 35h98m-98 7h73M14 124h104m-104 7h72" stroke-width="2.4"/>
+        <rect x="14" y="55" width="52" height="56" fill="url(#lines)"/>
+        <path d="M76 56h56m-56 8h46m-46 8h53m-53 8h34m-34 8h47m-47 8h55m-55 8h39" stroke-width="1.7"/>
+        <path d="M10 63V51h12m36 0h12v12m0 40v12H58m-36 0H10v-12" stroke-width="2.8"/>
+      </g>
+    </g>
+    <path d="M79 116v68m282-68v70m-141 0v70" stroke-dasharray="3 4"/>
+    <path d="m277 83 49-25h44M143 196l-49 25H50"/>
+    <use href="#node" x="277" y="83"/><use href="#node" x="143" y="196"/>
+    <circle cx="370" cy="58" r="2" fill="#2047d7"/><circle cx="50" cy="221" r="2" fill="#2047d7"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" fill="none" stroke="#185844">
+  <defs>
+    <pattern width="20" height="20" id="grid" patternUnits="userSpaceOnUse">
+      <path d="M0 20V0h20" stroke-width=".7" opacity=".2"/>
+    </pattern>
+    <g id="joint">
+      <circle r="13" fill="#d7eee1" stroke-width="1.5"/>
+      <circle r="8" fill="#478c72"/><circle r="4" fill="#e1f4e7"/>
+    </g>
+    <g id="leg">
+      <path d="M-8-5l17 1 25 42-2 9-36 49-4-1 26-54-26-34Z"/>
+      <path d="m1 7 24 35-25 43M9 16l4-3M7 21l8-5"/>
+      <circle cx="26" cy="42" r="7" fill="#e0f3e9"/><circle cx="26" cy="42" r="3.6" fill="#23634e"/>
+      <path d="M-5 90c-7 0-14 7-12 10H0l-1-10Z" fill="#104a3b"/>
+      <use href="#joint"/>
+    </g>
+  </defs>
+  <rect width="440" height="290" fill="url(#grid)" stroke="none"/>
+  <g stroke-width=".8" opacity=".68">
+    <path d="M40 234h356M101 87v159m236-183v174M83 124h267" stroke-dasharray="3 4"/>
+    <path d="M84 239h222m-220-4-4 8m226-8-4 8M101 257h235m-231-4-8 8m244-8-8 8"/>
+  </g>
+  <g stroke-width="1.4" stroke-linejoin="round">
+    <use href="#leg" x="124" y="126" fill="#53947c" transform="skewX(6)"/>
+    <use href="#leg" x="248" y="126" fill="#53947c" transform="skewX(6)"/>
+    <path d="m115 113-22-5-20-24-5 2 17 30 26 8" fill="#6fa78d"/>
+    <path d="m108 100 32-4h99l40 6 20 20-19 28-162-2-17-17v-23Z" fill="#b6dbc7"/>
+    <path d="m104 126 18-14h132l31 12-10 17H115Z" fill="#386f60"/>
+    <path d="M153 112h94l-12 30h-69Z" fill="#e2f3e9"/>
+    <path d="M122 100h143m-83 20-4 12m11-12-4 12m11-12-4 12m11-12-4 12m11-12-4 12m11-12-4 12"/>
+    <path d="m254 105 25-29 16 15-19 24" fill="#70a98e"/>
+    <path d="m268 81 15-15 38 4 19 16-5 19-43-1-18-10Z" fill="#e8f6ee"/>
+    <path d="m309 79 29 4-3 18-22-2Z" fill="#154a39"/>
+    <circle cx="325" cy="90" r="4" fill="#b7fecb"/>
+    <circle cx="287" cy="83" r="6" fill="#80b89f"/>
+    <path d="M281 68l-4-18 15 17M171 96v-9h33v9M177 87V74h21v13" fill="#609f87"/>
+    <path d="M177 79h21" stroke="#e9f8ef" stroke-width="3"/>
+    <use href="#leg" x="125" y="134" fill="#c7e3cf"/>
+    <use href="#leg" x="251" y="134" fill="#c7e3cf"/>
+  </g>
+  <g stroke-width="1.1">
+    <path d="M350 76q13 15 0 30M358 68q20 23 0 46M367 60q27 31 0 62"/>
+    <ellipse cx="187.5" cy="75" rx="38" ry="8" stroke-dasharray="3 4"/>
+    <ellipse cx="187.5" cy="75" rx="58" ry="13" opacity=".45"/>
+    <path d="M187 49v9m-5-5h10M69 177v9m-5-5h10m275-40v9m-5-5h10"/>
+  </g>
+</svg>

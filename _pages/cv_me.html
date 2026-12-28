@@ -1,0 +1,82 @@
+---
+layout: folio
+kind: cv
+title: CV — Yifan Cai
+description: "Yifan Cai’s CV. Software testing, backend development, projects and education in computer science and the Internet of Things."
+permalink: /cv/
+author_profile: false
+redirect_from:
+  - /resume
+---
+
+<header class="cv-head">
+  <div>
+    <p class="kicker" data-zh="个人简历">Curriculum vitae</p>
+    <h1>Yifan <em>Cai</em><span class="period">.</span></h1>
+  </div>
+  <a class="pill solid" href="/files/YifanCai_cv.pdf" download>
+    <span data-zh="下载英文简历 PDF">Download PDF</span>
+    <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+  </a>
+</header>
+
+<section class="cv-group section">
+  <h2 data-zh="实习经历">Experience</h2>
+  <div class="entries">
+    <article>
+      <div class="job">
+        <h3>POIZON <span data-zh="得物">/ Dewu</span></h3>
+        <span class="when" data-zh="2024 年 5 月 — 7 月">May — Jul 2024</span>
+      </div>
+      <p class="role" data-zh="软件测试工程师实习生 · 上海">Software Test Engineering Intern · Shanghai</p>
+      <p data-zh="使用 TestNG 为网关控制平台编写了 100 多个自动化测试用例，发现两处关键问题。使用 JMeter 对 Pulsar 进行并发读写压测，分析吞吐量和稳定性。">Wrote more than 100 automated tests for the gateway control plane with TestNG and found two critical bugs. Used JMeter to measure Pulsar throughput and stability under concurrent reads and writes.</p>
+    </article>
+    <article>
+      <div class="job">
+        <h3>InfiniFlow</h3>
+        <span class="when" data-zh="2024 年 1 月 — 4 月">Jan — Apr 2024</span>
+      </div>
+      <p class="role" data-zh="Python 开发实习生 · 上海">Python Development Intern · Shanghai</p>
+      <p data-zh="用 Flask 实现 RAGFlow 的文件管理接口，训练 PDF 检测模型。为 Infinity 的 40 多个数据库接口编写了 100 多个 pytest 测试用例，并参与搭建持续集成流程。">Developed file management APIs for RAGFlow with Flask and trained a model to detect elements in PDFs. Wrote over 100 pytest cases for more than 40 Infinity database interfaces and helped set up continuous integration.</p>
+      <div class="references">
+        <a href="https://github.com/infiniflow/ragflow">RAGFlow ↗</a>
+        <a href="https://github.com/infiniflow/infinity">Infinity ↗</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="cv-group section">
+  <h2 data-zh="教育背景">Education</h2>
+  <div class="entries">
+    <article>
+      <h3 data-zh="伦敦大学学院">University College London</h3>
+      <p class="role" data-zh="物联网系统工程硕士课程 · 英国伦敦">MSc programme in Systems Engineering for the Internet of Things · London, UK</p>
+      <p data-zh="嵌入式系统建模与设计、传感器系统设计、估计与控制、机器人机器学习。">Coursework in embedded systems, sensor design, estimation and control, and machine learning for robotics.</p>
+    </article>
+    <article>
+      <h3 data-zh="上海立信会计金融学院">Shanghai Lixin University of Accounting and Finance</h3>
+      <p class="role" data-zh="计算机科学与技术学士 · 中国上海 · 2020 — 2024">BSc in Computer Science and Technology · Shanghai, China · 2020 — 2024</p>
+      <p data-zh="课程涵盖数据结构与算法、计算机网络、操作系统、数据库和软件工程。">Coursework in algorithms and data structures, computer networks, operating systems, databases and software engineering.</p>
+    </article>
+  </div>
+</section>
+<section class="cv-group section">
+  <h2 data-zh="精选项目">Projects</h2>
+  <div class="entries">
+    <article>
+      <h3 data-zh="手语识别与翻译">Sign language translation</h3>
+      <p data-zh="带队开发基于 YOLO 与 NanoDet 的手语识别系统，负责前后端实现。">Led a team building a sign language recognition system with YOLO and NanoDet. Worked on both the front end and back end.</p>
+      <div class="references">
+        <a href="https://github.com/{{ site.author.github }}/Tosl-Management-System-Web" data-zh="前端 ↗">Front end ↗</a>
+        <a href="https://github.com/{{ site.author.github }}/Tosl-Management-System" data-zh="后端 ↗">Back end ↗</a>
+        <a href="https://github.com/{{ site.author.github }}/YOLOv5">YOLO ↗</a>
+        <a href="https://github.com/{{ site.author.github }}/nanodet">NanoDet ↗</a>
+      </div>
+    </article>
+    <article>
+      <h3>Dogee</h3>
+      <p data-zh="将脑电信号、导盲机器犬和移动端语音反馈结合起来的辅助出行概念设计。">A concept for assistive navigation combining EEG signals, a robotic guide dog and audio feedback through a mobile app.</p>
+      <div class="references"><a href="/files/Dogee_website.html" data-zh="项目页面 ↗">Project site ↗</a></div>
+    </article>
+  </div>
+</section>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="author" content="{{ site.author.name | escape }}">
+  <meta name="theme-color" content="#f9f9f6">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Yifan Cai">
+  <link rel="icon" type="image/svg+xml" href="/assets/folio/mark.svg">
+  <link rel="preload" as="font" href="/assets/folio/fonts/instrument-serif.woff2" crossorigin>
+  <link rel="preload" as="font" href="/assets/folio/fonts/geist.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/folio/folio.css">
+  <script defer src="/assets/folio/folio.js"></script>
+  {% if page.art %}<script defer src="/assets/folio/sculpture.js"></script>{% endif %}
+</head>
+<body id="top" class="{{ page.kind }}">
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="symbols">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-7-7 7 7-7 7"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15.5 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/>
+    </symbol>
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M3 16v4h18v-4"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main" data-zh="跳至正文">Skip to content</a>
+  <header class="mast wrap">
+    <a href="/" class="brand" aria-label="Fann Cai · Home">
+      <img src="/assets/folio/mark.svg" width="36" height="36" alt="">Fann Cai
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a class="menu-link" href="/#work" data-zh="项目">Projects</a>
+      <a class="menu-link" href="/#about" data-zh="关于我">About</a>
+      <a class="menu-link icon-link" href="/cv/" {% if page.kind == 'cv' %}aria-current="page"{% endif %}>
+        <span data-zh="简历">CV</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+      </a>
+      <button type="button" class="lang" aria-label="切换到中文" hidden>中文</button>
+      <a class="pill contact-link" href="#contact"><span data-zh="联系我">Get in touch</span>
+        <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    {{ content }}
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="reach">
+        <div>
+          <span class="kicker" data-zh="联系我">Get in touch</span>
+          <div class="email-row">
+            <a class="email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+            <button type="button" id="copy-email" class="round" aria-label="Copy email address" title="Copy email address" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
+            </button>
+            <span class="copy-result" role="status"></span>
+          </div>
+        </div>
+        <a class="icon-link github-link" href="https://github.com/{{ site.author.github }}">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <div class="colophon">
+        <span>© {{ site.time | date: '%Y' }} Yifan Cai</span>
+        <div class="end-links">
+          <a href="/sitemap/" data-zh="站点地图">Sitemap</a>
+          <a href="/feed.xml">RSS</a>
+          <a class="icon-link top-link" href="#top"><span data-zh="回到顶部">Back to top</span><svg aria-hidden="true" class="icon up"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
